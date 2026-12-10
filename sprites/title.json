@@ -1,0 +1,1 @@
+{"format":"gnome-patrol-sprites","version":2,"id":"title","image":"title.webp","scale":2,"faces":"right","fps":{"walk":8,"fly":10,"burrow":6},"frames":{"ui/title":{"x":0,"y":0,"w":1600,"h":900}}}

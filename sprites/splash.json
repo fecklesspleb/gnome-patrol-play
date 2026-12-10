@@ -1,0 +1,1 @@
+{"format": "gnome-patrol-sprites", "version": 2, "id": "splash", "image": "splash.webp", "scale": 2, "faces": "right", "frames": {"ui/splash-pebble": {"x": 4, "y": 4, "w": 384, "h": 564}, "ui/splash-lantern": {"x": 392, "y": 4, "w": 399, "h": 556}, "ui/splash-hose": {"x": 795, "y": 4, "w": 431, "h": 565}}}

@@ -1,0 +1,14 @@
+{
+ "sheets": [
+  "bugs.json",
+  "gnomes.json",
+  "ui.json",
+  "title.json",
+  "splash.json"
+ ],
+ "lazy": {
+  "birdbath": "map-birdbath.json",
+  "compost": "map-compost.json",
+  "shed": "map-shed.json"
+ }
+}

@@ -1,0 +1,1 @@
+{"format":"gnome-patrol-sprites","version":2,"id":"map-birdbath","image":"map-birdbath.webp","scale":2,"faces":"right","fps":{"walk":8,"fly":10,"burrow":6},"frames":{"map/birdbath":{"x":0,"y":0,"w":2128,"h":1776,"area":[0,-58,1064,888]}}}
